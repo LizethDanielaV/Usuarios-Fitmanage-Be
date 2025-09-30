@@ -2,7 +2,7 @@ import express from "express";
 import db, { testConnection, createTables }from "./db/db.js";
 import Administrador from "./models/Administrador.js";
 import Cliente from "./models/Cliente.js";
-
+import clienteRoutes from "./routes/ClienteRoutes.js";
 
 const app = express();
 app.use(express.json());
@@ -19,4 +19,7 @@ app.get("/", (req, res) => {
 
 // Llamadas a funciones de DB
 testConnection(); 
-createTables();
+//createTables();
+
+//endpoints
+app.use("/clientes", clienteRoutes);
