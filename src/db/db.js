@@ -1,11 +1,10 @@
 import { Sequelize } from "sequelize";
 
-
 //aca el 3er parametro es la contraseña, si la tienen vacia la dejan con ""
-const db = new Sequelize("usuariosFM", "root", "root", {
-host: "localhost",
-dialect: "mysql",
-port: 3307 //aca cambienlo al que tengan ustedes
+const db = new Sequelize("usuariosfm", "root", "", {
+  host: "localhost",
+  dialect: "mysql",
+  port: 3306, //aca cambienlo al que tengan ustedes
 });
 
 // Función para probar la conexión con la db
